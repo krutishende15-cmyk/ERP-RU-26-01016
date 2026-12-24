@@ -1,0 +1,14 @@
+{
+  "name": "Kruti shende",
+  "course": "B.Tech - CSE (AI & ML)",
+  "university": "Rungta International Skills University, Bhilai",
+  "department": "Computer Science and Engineering",
+  "specialization": "Artificial Intelligence & Machine Learning",
+  "skills": ["HTML", "CSS", "JavaScript", "Python", "C Programming", "Git & GitHub"],
+  "projects": [
+    "Student Profile Card",
+    "Simple Calculator",
+    "Event Registration Page",
+    "Personal Portfolio Website"
+  ]
+}
