@@ -1,9 +1,9 @@
-# Web Development Practicals
+# Web Development Laboratory - Practical Assignments
 
 **Name:** Kruti Shende  
 **Course:** B.Tech – CSE (AI & ML)  
 **University:** Rungta International Skills University, Bhilai  
-**Subject:** Web Development Laboratory - Practical Assignments
+**Subject:** Web Development 
 
 This repository contains all the laboratory practicals of the Web Development subject. Each unit is kept in a separate folder with its source code and output screenshots. The practicals cover HTML5, CSS3, JavaScript, JSON and hosting a website using GitHub Pages.
 
