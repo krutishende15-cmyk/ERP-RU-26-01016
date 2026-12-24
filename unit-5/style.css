@@ -1,0 +1,176 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #eef1f6;
+  color: #333;
+}
+
+header {
+  background-color: #0b2c7a;
+  color: white;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #f59e0b;
+}
+
+section {
+  padding: 60px 20px;
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+}
+
+section h2 {
+  color: #1a2b4c;
+  margin-bottom: 25px;
+  font-size: 28px;
+}
+
+.home {
+  background-color: #fdfdf2;
+  margin-top: 30px;
+  border-radius: 15px;
+}
+
+.avatar {
+  width: 90px;
+  height: 90px;
+  background-color: #0b2c7a;
+  color: white;
+  font-size: 30px;
+  font-weight: bold;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 20px;
+}
+
+.home h1 {
+  color: #1a2b4c;
+  margin-bottom: 10px;
+}
+
+.uni {
+  color: #777;
+  margin: 8px 0 25px;
+}
+
+.btn {
+  background-color: #0b2c7a;
+  color: white;
+  padding: 12px 25px;
+  text-decoration: none;
+  border-radius: 25px;
+  font-weight: bold;
+}
+
+.skills span {
+  display: inline-block;
+  background-color: #e3ebfb;
+  color: #0b2c7a;
+  padding: 10px 20px;
+  margin: 6px;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+.projects {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.project-card {
+  background-color: white;
+  padding: 25px;
+  width: 260px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+}
+
+.project-card h3 {
+  color: #0b2c7a;
+  margin-bottom: 10px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 500px;
+  margin: auto;
+}
+
+input, textarea {
+  padding: 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+textarea {
+  height: 110px;
+  resize: none;
+}
+
+form button {
+  background-color: #0b2c7a;
+  color: white;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#msg {
+  margin-top: 15px;
+  color: green;
+  font-weight: bold;
+}
+
+footer {
+  background-color: #1a2b4c;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    gap: 10px;
+  }
+  nav a {
+    margin: 0 8px;
+    font-size: 14px;
+  }
+}
